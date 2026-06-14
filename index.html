@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Game ular klasik modern yang responsif dan siap deploy." />
+  <title>Snake Rush | Game Ular</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero-card">
+      <div class="topbar">
+        <div>
+          <p class="eyebrow">Classic Arcade Game</p>
+          <h1>Snake Rush</h1>
+        </div>
+        <button id="themeBtn" class="icon-btn" aria-label="Ganti tema">🌙</button>
+      </div>
+
+      <div class="stats">
+        <div>
+          <span>Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span>High Score</span>
+          <strong id="highScore">0</strong>
+        </div>
+        <div>
+          <span>Level</span>
+          <strong id="level">Easy</strong>
+        </div>
+      </div>
+
+      <div class="game-shell">
+        <canvas id="gameCanvas" width="520" height="520" aria-label="Area permainan snake"></canvas>
+
+        <div id="overlay" class="overlay">
+          <div class="overlay-content">
+            <h2 id="overlayTitle">Snake Rush</h2>
+            <p id="overlayText">
+              Makan buah, panjangkan ular, dan jangan menabrak dinding atau badan sendiri.
+            </p>
+
+            <div class="difficulty">
+              <button class="difficulty-btn active" data-speed="130" data-label="Easy">Easy</button>
+              <button class="difficulty-btn" data-speed="95" data-label="Normal">Normal</button>
+              <button class="difficulty-btn" data-speed="65" data-label="Hard">Hard</button>
+            </div>
+
+            <button id="startBtn" class="primary-btn">Mulai Game</button>
+            <p class="hint">Keyboard: ↑ ↓ ← → / WASD · Pause: Space</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="control-btn" data-dir="up" aria-label="Atas">▲</button>
+        <div>
+          <button class="control-btn" data-dir="left" aria-label="Kiri">◀</button>
+          <button class="control-btn" data-dir="down" aria-label="Bawah">▼</button>
+          <button class="control-btn" data-dir="right" aria-label="Kanan">▶</button>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="pauseBtn" class="secondary-btn">Pause</button>
+        <button id="restartBtn" class="secondary-btn">Restart</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
